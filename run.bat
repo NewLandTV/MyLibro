@@ -1,2 +1,2 @@
 @echo off
-call python .\src\main.py
+call .\.venv\Scripts\python.exe .\src\main.py
